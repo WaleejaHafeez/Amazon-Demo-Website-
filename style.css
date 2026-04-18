@@ -1,0 +1,268 @@
+*{
+    margin: 0px;
+    font-family: Arial;
+    border: border-box;
+}
+/* first box */
+.navbar{
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    height: 50px;
+    width: 160px;
+}
+.logo{
+    background-image: url(Amazon.png);
+    background-size:cover;
+    height: 50px;
+    width: 100%;
+ 
+}
+.border{
+    border: 1.5px solid transparent;
+}
+.border:hover{
+    border: 1.5px solid white;
+}
+/* second box */
+.first{
+    font-size: 0.85rem;
+    color:#cccc;
+    margin-left: 15px;
+    
+}
+.second{
+    font-size:1rem ;
+    color: #ffff;
+    margin-left: 3px;
+}
+.add-icon{
+    display: flex;
+}
+/* box 3 */
+.nav-search{
+    width: 600px;
+    height: 40px;
+    background-color: palevioletred;
+    display: flex;
+    border-radius: 4px;
+    justify-content: space-evenly;
+}
+.nav-search:hover{
+    border: 2px solid orange;
+}
+.serach-select{
+    border-top-left-radius: 4px;
+     border-bottom-left-radius: 4px;
+     text-align: center;
+     border: none;
+     background-color: #f3f3f3;
+}
+.serach-input{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+.search-icon{
+    width: 45px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+    background-color: rgb(212, 130, 7);
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    color: #0f1111;
+}
+/* box 4 */
+span{
+    font-size: 0.85rem;
+
+  
+}
+.add-second{
+    font-size: 1rem;
+    font-weight: 700px;
+
+}
+/* box 5 */
+.nav-cart i{
+    font-size: 35px;
+}
+.nav-cart{
+    font-size: 0.85rem;
+    font-weight: 700px;
+}
+/* box6 */
+.panel{
+    display: flex;
+     background-color: #222f3d;
+        height: 40px;
+        color:white ;
+        align-items: center;
+        justify-content: space-evenly;
+}
+.panel-ops p{
+    display: inline;
+    margin-left: 10px;
+  
+ 
+  
+}
+.panel-ops{
+    width: 70%;
+    font-size: 0.85rem;
+
+}
+.panel-deals{
+    font-size: 0.85rem;
+    font-weight: 700px;
+}
+/* Hero section */
+.hero-section{
+    background-image: url(hero.png);
+    background-size: cover;
+    height: 345px;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-msg{
+    background-color: white;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0f1111;
+    position: relative;
+    top: 130px;
+    width: 80%;
+
+}
+.hero-msg a{
+    color: #007185;
+}
+.shop-section{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+    align-items: center;
+    flex-wrap: wrap; 
+}
+.box{
+    height: 400px;
+    /* border: 2px solid black; */
+    width: 20%;
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin-top: 10px;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    padding: 20px 0px 15px;
+}
+.box-img{
+    height: 300px;
+    margin-top: 1.5rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    background-size: cover;
+  
+}
+.shop-section p{
+    color: #007185;
+    position: relative;
+    top: 35px;
+  left: 18px;
+
+}
+.shop-section h2{
+      position: relative;
+    top: 20px;
+  left: 15px;
+  font-size: 20px;
+
+}
+footer{
+    margin-top: 18px;
+}
+.footer-panel1{
+    height: 50px;
+    width: 100%;
+    background-color: #2f3f50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: 600px;
+    font-size: 0.85rem;
+}
+.footer-panel2{
+    height: 600px;
+    background-color: #222f3d;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+
+
+}
+ul{
+    margin-top: 100px;
+}
+ul a{
+    display: block;
+    font-size: 0.85rem;
+    color: #dddddd;
+    margin-top: 20px;
+    text-decoration: none;
+}
+a:hover{
+    cursor: auto;
+}
+
+.footer-panel3{
+    height: 70px;
+    background-color: #222f3d;
+    border-top: 0.5px solid white;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo2{
+    background-image: url(Amazon.png);
+    background-size:cover;
+    height: 50px;
+    width: 170px;
+
+}
+.footer-panel4{
+    height: 50px;
+    background-color: #2f3f50;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.pages a{
+    color: #dddddd;
+    font-size: 0.85rem;
+    margin-left: 30px;
+    text-decoration: none;
+}
+a:hover{
+    border-bottom:1.5px solid white ;
+}
+.copyright{
+color: #dddddd;
+font-weight: 400px;
+font-size: 1rem;
+text-align: center;
+
+}
